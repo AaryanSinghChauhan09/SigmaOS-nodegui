@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-nodegui"
+version = "0.1.0"
+category = "gui-platform"
+description = "SigmaOS NodeGUI — Node.js native Qt desktop GUI framework"
