@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nodegui-maintenance
-description: Maintain SigmaOS-nodegui (system): SigmaOS NodeGUI — Node.js native Qt desktop GUI framework
+description: "Maintain SigmaOS-nodegui (system): SigmaOS NodeGUI — Node.js native Qt desktop GUI framework"
 ---
 
 # SigmaOS-nodegui Maintenance & Parity Skill
