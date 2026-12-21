@@ -4,7 +4,7 @@ SigmaOS NodeGUI — Node.js native Qt desktop GUI framework
 
 ## Overview
 
-`SigmaOS-nodegui` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-nodegui` — SigmaOS NodeGUI — Node.js native Qt desktop GUI framework. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
